@@ -1,6 +1,6 @@
 accelerate>=0.16.0
 torchvision
-transformers>=4.25.1
+transformers==4.56.2
 ftfy
 tensorboard
 Jinja2
